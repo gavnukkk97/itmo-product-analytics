@@ -1,7 +1,7 @@
 # Лекция 1. Что делает аналитику полезной?
 
 📺 [Запись лекции — плейлист курса на YouTube](https://www.youtube.com/playlist?list=PLPlYipDKg8po) ·
-📄 [Слайды (PDF)](../pdf/lecture-01-why-analytics.pdf) · ⬅️ [Все лекции](../README.md)
+📄 [Слайды (PDF)](../pdf/lecture-01-why-analytics.pdf) · 📝 [Заметка на 2 листа](../pdf/notes-lecture-01.pdf) · ⬅️ [Все лекции](../README.md)
 
 Зачем бизнесу аналитика как функция, в чём её миссия и что отличает полезную аналитику от «выгрузок по запросу».
 

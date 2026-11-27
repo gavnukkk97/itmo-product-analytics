@@ -2,10 +2,10 @@
 
 Лекция прошла в два занятия. ⬅️ [Все лекции](../README.md)
 
-| Часть | Запись | Слайды |
-|---|---|---|
-| 1. Кейсы: Ozon, inDrive, X5 — 21 ноября | 📺 [YouTube](https://www.youtube.com/watch?v=FLHjpYHFLZo) | 📄 [PDF, 4 слайда](../pdf/lecture-05-1-cases.pdf) |
-| 2. Хранилище и визуализация — 25 ноября | 📺 [YouTube](https://www.youtube.com/watch?v=GvnjSq1hHUA) | 📄 [PDF, 29 слайдов](../pdf/lecture-05-2-storage-visualization.pdf) |
+| Часть | Запись | Слайды | Заметка |
+|---|---|---|---|
+| 1. Кейсы: Ozon, inDrive, X5 — 21 ноября | 📺 [YouTube](https://www.youtube.com/watch?v=FLHjpYHFLZo) | 📄 [PDF, 4 слайда](../pdf/lecture-05-1-cases.pdf) | 📝 [2 листа](../pdf/notes-lecture-05-1.pdf) |
+| 2. Хранилище и визуализация — 25 ноября | 📺 [YouTube](https://www.youtube.com/watch?v=GvnjSq1hHUA) | 📄 [PDF, 29 слайдов](../pdf/lecture-05-2-storage-visualization.pdf) | 📝 [2 листа](../pdf/notes-lecture-05-2.pdf) |
 
 Откуда берётся цифра, почему её нельзя «просто выгрузить» и как показать её так, чтобы по ней приняли решение,
 а не пролистали.

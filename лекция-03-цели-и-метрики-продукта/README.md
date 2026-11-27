@@ -1,7 +1,7 @@
 # Лекция 3. Цели и метрики продукта
 
 📺 [Запись лекции — плейлист курса на YouTube](https://www.youtube.com/playlist?list=PLPlYipDKg8po) ·
-📄 [Слайды (PDF)](../pdf/lecture-03-product-goals-metrics.pdf) · ⬅️ [Все лекции](../README.md)
+📄 [Слайды (PDF)](../pdf/lecture-03-product-goals-metrics.pdf) · 📝 [Заметка на 2 листа](../pdf/notes-lecture-03.pdf) · ⬅️ [Все лекции](../README.md)
 
 Какие цели бывают у продукта, как их мерить, как метрики складываются в дерево до денег и почему хорошая модель
 ещё не значит хороший бизнес.

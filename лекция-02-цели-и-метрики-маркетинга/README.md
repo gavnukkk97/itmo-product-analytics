@@ -1,7 +1,7 @@
 # Лекция 2. Цели и эффективность маркетинга
 
 📺 [Запись лекции — плейлист курса на YouTube](https://www.youtube.com/playlist?list=PLPlYipDKg8po) ·
-📄 [Слайды (PDF)](../pdf/lecture-02-marketing-goals-metrics.pdf) · ⬅️ [Все лекции](../README.md)
+📄 [Слайды (PDF)](../pdf/lecture-02-marketing-goals-metrics.pdf) · 📝 [Заметка на 2 листа](../pdf/notes-lecture-02.pdf) · ⬅️ [Все лекции](../README.md)
 
 Какие цели бывают у маркетинга, как он связан с продуктом и какими метриками оценивать его эффективность.
 
